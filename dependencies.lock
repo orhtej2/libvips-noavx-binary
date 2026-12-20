@@ -66,4 +66,4 @@ GVDB_REPO="https://gitlab.gnome.org/GNOME/gvdb.git"
 GVDB_REF="c6f2359cc1d00f16e0a0e2527fa0bc1882b8b5ab"
 
 MESON_REPO="https://github.com/mesonbuild/meson.git"
-MESON_TAG="1.12.1"
+MESON_TAG="1.13.0"
